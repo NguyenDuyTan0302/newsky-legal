@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - TNS Scanner (NewSky Express)</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.6; }
+h1 { border-bottom: 2px solid #2563eb; padding-bottom: 8px; }
+h2 { color: #2563eb; margin-top: 32px; }
+.meta { color: #666; font-size: 14px; }
+ul { padding-left: 24px; }
+code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+.contact { background: #f9fafb; border-left: 4px solid #2563eb; padding: 12px 16px; margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — TNS Scanner</h1>
+<p class="meta">App: <strong>NewSky Express Scanner</strong> (com.newsky.tnsscanner) · Effective: May 2026 · Last updated: 2026-05-08</p>
+
+<p>This privacy policy describes how <strong>NewSky Express / NewLightTech</strong> ("we", "our", "us") collects, uses, and protects information when you use the <strong>TNS Scanner</strong> Android application (the "App"). The App is an internal logistics tool for NewSky Express staff (sales, warehouse, managers) to create shipment orders, scan barcodes, and print labels.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information you provide</h3>
+<ul>
+  <li><strong>Account credentials</strong>: username and API key used to authenticate against our internal Odoo backend (<code>erp.newlighttech.vn</code> / <code>staging.newlighttech.vn</code>).</li>
+  <li><strong>Order data</strong>: customer codes, shipment routes, package dimensions, weights, notes you enter when creating sale orders.</li>
+</ul>
+
+<h3>1.2 Device permissions used</h3>
+<ul>
+  <li><strong>Camera (<code>android.permission.CAMERA</code>)</strong>: used solely for scanning barcodes and QR codes on packages via Google ML Kit. Camera frames are processed on-device in real time and are <em>not</em> stored, uploaded, or transmitted off the device.</li>
+  <li><strong>Internet (<code>android.permission.INTERNET</code>)</strong>: used to communicate with our Odoo backend over HTTPS to create and read sale orders, customers, and shipments.</li>
+  <li><strong>Notifications (<code>android.permission.POST_NOTIFICATIONS</code>)</strong>: used to deliver push notifications about order status via Firebase Cloud Messaging and OneSignal.</li>
+  <li><strong>Bluetooth (optional)</strong>: used to connect to ESC/POS thermal printers for label printing. No Bluetooth data is collected or transmitted.</li>
+</ul>
+
+<h3>1.3 Automatically collected information</h3>
+<ul>
+  <li><strong>Push notification tokens</strong>: Firebase Cloud Messaging (FCM) and OneSignal generate a per-device token used to deliver notifications. The token is stored on our backend linked to your user account.</li>
+  <li><strong>Crash and diagnostic logs</strong>: anonymous crash reports may be sent to help us fix bugs.</li>
+</ul>
+
+<h2>2. How We Use Information</h2>
+<ul>
+  <li>To authenticate users and authorize access to their company data.</li>
+  <li>To create, read, and update logistics records (sale orders, customers, shipments) on our backend.</li>
+  <li>To send operational push notifications (order updates, assignments).</li>
+  <li>To diagnose and fix technical issues.</li>
+</ul>
+
+<h2>3. Data Sharing</h2>
+<p>We do <strong>not</strong> sell or rent your data. We share data only with the following service providers strictly necessary to operate the App:</p>
+<ul>
+  <li><strong>Google Firebase</strong> (Cloud Messaging) — push notification delivery.</li>
+  <li><strong>OneSignal</strong> — push notification delivery.</li>
+  <li><strong>Our self-hosted Odoo backend</strong> — primary data storage on infrastructure controlled by NewLightTech.</li>
+</ul>
+
+<h2>4. Data Retention</h2>
+<p>Order and customer data are retained on our Odoo backend according to NewSky Express business and legal record-keeping policies. You may request deletion of your user account by contacting us at the email below; deletion of associated business records is subject to applicable accounting/tax retention laws.</p>
+
+<h2>5. Data Security</h2>
+<ul>
+  <li>All network traffic uses <strong>HTTPS/TLS</strong>.</li>
+  <li>API keys are stored using Android's <strong>EncryptedSharedPreferences</strong> (AES-256, hardware-backed when available).</li>
+  <li>The App is distributed only via Google Play Internal Testing to authorized NewSky Express staff.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is intended for business use by adult employees and is not directed at children under 13.</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>We may update this policy from time to time. Material changes will be communicated via in-app notice or email. The "Last updated" date at the top reflects the latest revision.</p>
+
+<h2>8. Contact</h2>
+<div class="contact">
+  <strong>NewLightTech / NewSky Express</strong><br>
+  Email: <a href="mailto:duytannguyen03022003@gmail.com">duytannguyen03022003@gmail.com</a><br>
+  Website: <a href="https://newlighttech.vn">https://newlighttech.vn</a>
+</div>
+
+</body>
+</html>
